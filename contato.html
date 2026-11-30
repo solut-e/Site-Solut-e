@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <title>Fale com um especialista | Solut_e Energia</title>
+  <meta name="description" content="Converse com a equipe da Solut_e sobre a energia da sua empresa. Atendimento presencial e remoto para empresas em todo o Brasil.">
+  <link rel="icon" type="image/png" href="assets/050afb3ffc99fc9e6061672a8b72f3fa.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <style>
+    
+    @font-face{font-family:'Neurial Grotesk';src:url('assets/a154e740c79ab64238a800dfc5b13f65.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;}
+    @font-face{font-family:'Neurial Grotesk';src:url('assets/55fdf49aa82eaceedaf6514f8810a81b.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap;}
+    @font-face{font-family:'Neurial Grotesk';src:url('assets/915ed93a5af703af7620ad2241628b51.woff2') format('woff2');font-weight:500;font-style:italic;font-display:swap;}
+    @font-face{font-family:'Neurial Grotesk';src:url('assets/66e5d960291ab1b58d609de5a055993d.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap;}
+    @font-face{font-family:'Neurial Grotesk';src:url('assets/7d1d4a8cc87886f5ee2ab1e5d0934087.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap;}
+
+    
+    html{scroll-behavior:smooth;}
+    :root{
+      --navy:#152C63; --navy2:#0D1B42; --nearblack:#090C14;
+      --orange:#FF4E1F; --blue-tech:#2F6FED; --paper:#F4F1EC;
+      --ink:#12182B; --muted-ink:#5B6072; --line-light:#E1DBCF;
+      --text-onDark:#EEF1FA; --muted-onDark:#9AA4C4; --line-dark:#2B3E7C;
+    }
+    *{box-sizing:border-box;}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:'Neurial Grotesk',system-ui,sans-serif;font-size:16px;line-height:1.55;}
+    h1,h2,h3{font-family:'Neurial Grotesk',system-ui,sans-serif;margin:0;font-weight:700;}
+    p{margin:0;}
+    .mono{font-family:'IBM Plex Mono',monospace;}
+    .accent{font-family:'Neurial Grotesk',sans-serif;font-style:italic;font-weight:500;color:var(--orange);}
+    a{color:var(--blue-tech);text-decoration:none;}
+    button{font-family:inherit;cursor:pointer;}
+    ::selection{background:var(--orange);color:#fff;}
+    a:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-offset:3px;}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.16,.8,.3,1),transform .7s cubic-bezier(.16,.8,.3,1);transition-delay:var(--d,0s);}
+    .reveal.in-view{opacity:1;transform:translateY(0);}
+    .reveal-group > *{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.16,.8,.3,1),transform .7s cubic-bezier(.16,.8,.3,1);}
+    .reveal-group.in-view > *{opacity:1;transform:translateY(0);}
+    .reveal-group > *:nth-child(1){transition-delay:0s}
+    .reveal-group > *:nth-child(2){transition-delay:.08s}
+    .reveal-group > *:nth-child(3){transition-delay:.16s}
+    .reveal-group > *:nth-child(4){transition-delay:.24s}
+    .reveal-group > *:nth-child(5){transition-delay:.32s}
+    .hover-lift{transition:transform .3s cubic-bezier(.16,.8,.3,1),box-shadow .3s ease,border-color .3s ease;}
+    .hover-lift:hover{transform:translateY(-4px);}
+    @media (prefers-reduced-motion: reduce){
+      .reveal,.reveal-group > *{transition:none;opacity:1;transform:none;}
+      .hover-lift{transition:none;}
+    }
+    @media (max-width:900px){
+      .g2{grid-template-columns:1fr !important;}
+      .g3{grid-template-columns:1fr !important;}
+      .g4{grid-template-columns:1fr 1fr !important;}
+      .g5{grid-template-columns:1fr 1fr !important;}
+      .nav-links{display:none !important;}
+    }
+    @media (max-width:560px){
+      .g4{grid-template-columns:1fr !important;}
+      .g5{grid-template-columns:1fr !important;}
+    }
+
+    
+      @media (max-width:560px){.hdr-cta{display:none !important;}}
+    .ct-hero{position:relative;overflow:hidden;padding:150px 0 96px;background:linear-gradient(165deg,#06143A 0%,#0A2160 40%,#081A4D 72%,#030B22 100%);}
+    .ct-tex{position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='s'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.15' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .85  0 0 0 0 .92  0 0 0 0 1  0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23s)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='d'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006 .03' numOctaves='2' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23d)'/%3E%3C/svg%3E");background-size:180px 180px,600px 600px;mix-blend-mode:overlay;opacity:.9;}
+    .ct-glow{position:absolute;left:-200px;top:-150px;width:900px;height:700px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(47,111,237,.3) 0%,rgba(47,111,237,0) 70%);filter:blur(20px);pointer-events:none;}
+    .of-sec-glow{position:absolute;right:-220px;bottom:-200px;width:800px;height:650px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(69,160,255,.22) 0%,rgba(69,160,255,0) 70%);filter:blur(24px);pointer-events:none;}
+    .ct-icon-bg{position:absolute;left:-60px;top:50%;width:640px;margin-top:-292px;opacity:.16;filter:drop-shadow(0 0 60px rgba(69,160,255,.4));animation:ctIconBob 4.5s ease-in-out infinite;pointer-events:none;}
+    .ct-icon-bg img{display:block;width:100%;height:auto;}
+    @keyframes ctIconBob{0%,100%{transform:translateY(0);}50%{transform:translateY(-22px);}}
+    @media (max-width:900px){.ct-icon-bg{width:360px;left:-70px;margin-top:-164px;opacity:.12;}}
+    @media (prefers-reduced-motion: reduce){.ct-icon-bg{animation:none;}}
+    .ct-channels{display:flex;flex-wrap:nowrap;gap:10px;margin-top:36px;}
+    .ct-ch{display:flex;align-items:center;gap:9px;padding:8px 14px 8px 8px;white-space:nowrap;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#fff;transition:background .25s ease;}
+    .ct-ch:hover{background:rgba(255,255,255,.14);}
+    .ct-ch-ic{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--orange);color:#fff;}
+    .ct-ch small{display:block;font-size:11px;color:rgba(255,255,255,.65);}
+    .ct-ch b{display:block;font-size:13.5px;}
+    @media (max-width:1100px){.ct-channels{flex-wrap:wrap;}}
+    .ct-form{position:relative;background:#fff;border-radius:22px;padding:34px;box-shadow:0 40px 80px rgba(0,0,0,.35);}
+    .ct-form h2{font-size:26px;font-style:italic;color:var(--navy);}
+    .ct-form-sub{margin-top:6px;font-size:14px;color:var(--muted-ink);}
+    .cf-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;margin-top:22px;}
+    .cf-full{grid-column:1 / -1;}
+    .cf-field{display:flex;flex-direction:column;gap:6px;}
+    .cf-field > label{font-size:12.5px;font-weight:700;color:var(--navy);}
+    .cf-field i{color:var(--orange);font-style:normal;}
+    .cf-field input,.cf-field select,.cf-field textarea{width:100%;padding:12px 14px;border-radius:10px;border:1.5px solid #E1DBCF;background:var(--paper);font-family:inherit;font-size:14.5px;color:var(--ink);transition:border-color .2s ease,background .2s ease;}
+    .cf-field textarea{resize:vertical;min-height:84px;}
+    .cf-field input:focus,.cf-field select:focus,.cf-field textarea:focus{outline:none;border-color:var(--blue-tech);background:#fff;}
+    .cf-field .is-bad{border-color:#D93A1E;background:#FFF5F2;}
+    .cf-chips{display:flex;flex-wrap:wrap;gap:8px;}
+    .cf-chip{position:relative;cursor:pointer;}
+    .cf-chip input{position:absolute;opacity:0;pointer-events:none;}
+    .cf-chip span{display:inline-block;padding:8px 13px;border-radius:999px;border:1.5px solid #E1DBCF;background:var(--paper);font-size:13px;font-weight:700;color:var(--muted-ink);transition:all .2s ease;}
+    .cf-chip input:checked + span{border-color:var(--navy);background:var(--navy);color:#fff;}
+    .cf-chip input:focus-visible + span{outline:2px solid var(--orange);outline-offset:2px;}
+    .cf-consent{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;line-height:1.5;color:var(--muted-ink);cursor:pointer;}
+    .cf-consent input{margin-top:2px;width:16px;height:16px;accent-color:var(--orange);flex:none;}
+    .cf-error{min-height:18px;margin-top:12px;font-size:13px;font-weight:700;color:#D93A1E;}
+    .cf-btn{width:100%;margin-top:6px;display:flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.28) 100%), var(--orange);color:#fff;font-weight:700;font-size:16px;padding:15px 22px;border-radius:10px;border:none;box-shadow:0 12px 26px rgba(255,78,31,.35);transition:transform .2s ease;}
+    .cf-btn:hover{transform:translateY(-2px);}
+    .ct-form-done{display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:420px;}
+    .ct-form.is-done .ct-form-body{display:none;}
+    .ct-form.is-done .ct-form-done{display:flex;animation:ctPop .5s cubic-bezier(.34,1.56,.64,1);}
+    @keyframes ctPop{from{opacity:0;transform:scale(.92);}to{opacity:1;transform:none;}}
+    .ct-done-ic{display:flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:50%;background:var(--orange);color:#fff;box-shadow:0 14px 30px rgba(255,78,31,.4);}
+    .ct-form-done h2{margin-top:20px;}
+    .ct-form-done p{margin-top:10px;font-size:15px;color:var(--muted-ink);max-width:34ch;}
+    .ns{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px;}
+    .ns-rail{position:absolute;left:16.6%;right:16.6%;top:32px;height:3px;border-radius:3px;background:rgba(21,44,99,.12);}
+    .ns-rail span{position:absolute;inset:0;width:0;border-radius:3px;background:linear-gradient(90deg,var(--navy),var(--blue-tech),var(--orange));transition:width 2s cubic-bezier(.4,.1,.2,1) .2s;}
+    .ns.in-view .ns-rail span{width:100%;}
+    .ns-step{position:relative;text-align:center;}
+    .ns-n{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:66px;height:66px;border-radius:50%;background:#fff;border:2px solid rgba(21,44,99,.15);font-family:'Neurial Grotesk',sans-serif;font-size:22px;font-weight:700;font-style:italic;color:var(--navy);transition:all .5s ease;transition-delay:calc(.3s + var(--i) * .6s);}
+    .ns.in-view .ns-n{background:var(--navy);border-color:var(--blue-tech);color:#fff;box-shadow:0 0 0 6px rgba(47,111,237,.12),0 12px 28px rgba(21,44,99,.3);}
+    .ns-step:last-child .ns-n{}
+    .ns.in-view .ns-step:last-child .ns-n{background:var(--orange);border-color:var(--orange);box-shadow:0 0 0 6px rgba(255,78,31,.15),0 12px 28px rgba(255,78,31,.35);}
+    .ns-step h3{margin-top:18px;font-size:19px;color:var(--navy);}
+    .ns-step p{margin-top:8px;font-size:15px;line-height:1.6;color:var(--muted-ink);max-width:30ch;margin-left:auto;margin-right:auto;}
+    .of-card{position:relative;overflow:hidden;border-radius:18px;min-height:280px;box-shadow:0 24px 50px rgba(0,0,0,.35);}
+    .of-card > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.16,.8,.3,1);}
+    .of-card:hover > img{transform:scale(1.06);}
+    .of-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,12,20,.15) 0%,rgba(9,12,20,.9) 100%);}
+    .of-body{position:absolute;left:0;right:0;bottom:0;padding:24px;color:#fff;}
+    .of-tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.04em;color:#fff;background:rgba(255,78,31,.9);padding:4px 10px;border-radius:999px;}
+    .of-body h3{margin-top:6px;font-size:20px;}
+    .of-body p{margin-top:6px;font-size:11.5px;line-height:1.5;color:rgba(255,255,255,.85);}
+    .of-map{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:12px;font-weight:700;color:#fff;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);transition:background .25s ease;}
+    .of-map:hover{background:var(--orange);border-color:var(--orange);}
+    @media (max-width:900px){.ns{grid-template-columns:1fr;}.ns-rail{display:none;}.ct-hero h1{font-size:34px !important;}}
+    @media (max-width:560px){.cf-grid{grid-template-columns:1fr;}.ct-form{padding:24px;}}
+    @media (prefers-reduced-motion: reduce){.ns-rail span{width:100%;transition:none;}.ns-n{transition:none;}}
+</style>
+
+</head>
+<body>
+
+<div style="width:100%;min-height:100%;background:var(--paper);">
+
+  <!-- CONTATO PRINCIPAL -->
+  <section class="ct-hero" style="position:relative;">
+    <!-- CABEÇALHO -->
+    <div style="position:absolute;top:0;left:0;right:0;z-index:3;padding:24px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+    <a href="index.html" style="display:flex;align-items:center;">
+      <img src="assets/d7781537ea36465a768f2703843ffe12.png" alt="Solut_e Energia" style="height:34px;width:auto;">
+    </a>
+    <div style="background:rgba(9,12,20,.55);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:6px 6px 6px 26px;display:flex;align-items:center;gap:30px;">
+      <nav class="nav-links" style="display:flex;gap:22px;">
+        <a href="index.html" style="color:rgba(255,255,255,.65);font-size:15px;">Início</a>
+        <a href="sobre.html" style="color:rgba(255,255,255,.65);font-size:15px;">Solut_e</a>
+        <a href="mercado-livre.html" style="color:rgba(255,255,255,.65);font-size:15px;">Mercado Livre</a>
+        <a href="smart.html" style="color:rgba(255,255,255,.65);font-size:15px;">Smart</a>
+        <a href="radar.html" style="color:rgba(255,255,255,.65);font-size:15px;">Radar</a>
+        <a href="contato.html" style="color:#fff;font-size:15px;">Contato</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:8px;">
+        <a href="https://www.solut-esmart.com.br/login" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:6px;background:linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.28) 100%), var(--blue-tech);color:#fff;font-weight:700;font-size:13px;padding:5px 14px 5px 5px;border-radius:999px;white-space:nowrap;">
+          <img src="assets/6ab156e59e2d603b7985a0f357e76b7b.png" alt="" style="width:22px;height:22px;border-radius:999px;">
+          Portal do Cliente
+        </a>
+      </div>
+    </div>
+    </div>
+
+    <div class="ct-tex" aria-hidden="true"></div>
+    <div class="ct-glow" aria-hidden="true"></div>
+    <div class="ct-icon-bg" aria-hidden="true"><img src="assets/050afb3ffc99fc9e6061672a8b72f3fa.png" alt=""></div>
+    <div class="g2" style="position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;">
+      <div>
+        <h1 class="reveal" style="font-size:44px;line-height:1.12;letter-spacing:-0.01em;color:#fff;">Vamos conversar sobre<br /><span class="accent">a energia da sua empresa.</span></h1>
+        <p class="reveal" style="--d:.06s;margin-top:18px;font-size:18px;line-height:1.6;color:rgba(255,255,255,.82);max-width:46ch;">Conte com uma equipe especializada para analisar sua operação, identificar oportunidades e acompanhar o seu consumo de energia elétrica.</p>
+        <div class="ct-channels reveal" style="--d:.14s;">
+          <a href="tel:08005580092" class="ct-ch"><span class="ct-ch-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><small>Ligue grátis</small><b>0800 558 0092</b></span></a>
+          <a href="https://www.linkedin.com/company/solut-eenergia/" target="_blank" rel="noopener" class="ct-ch"><span class="ct-ch-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5zM3 9.5h4V21H3zM9 9.5h3.8v1.56h.05c.53-.98 1.83-2.02 3.77-2.02 4.03 0 4.77 2.58 4.77 5.94V21h-4v-5.6c0-1.34-.02-3.06-1.86-3.06-1.87 0-2.16 1.46-2.16 2.97V21H9z"/></svg></span><span><small>LinkedIn</small><b>solut-eenergia</b></span></a>
+          <a href="https://www.instagram.com/solut_eenergia/" target="_blank" rel="noopener" class="ct-ch"><span class="ct-ch-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><span><small>Instagram</small><b>@solut_eenergia</b></span></a>
+        </div>
+      </div>
+
+      <form class="ct-form reveal" id="ctForm" style="--d:.08s;" novalidate>
+        <div class="ct-form-body">
+          <h2>Fale com um especialista</h2>
+          <p class="ct-form-sub">Preencha os dados e nossa equipe entra em contato.</p>
+          <div class="cf-grid">
+            <div class="cf-field"><label for="cfNome">Nome <i>*</i></label><input id="cfNome" name="cfNome" type="text" placeholder="Seu nome" required></div>
+            <div class="cf-field"><label for="cfEmpresa">Empresa <i>*</i></label><input id="cfEmpresa" name="cfEmpresa" type="text" placeholder="Nome da empresa" required></div>
+            <div class="cf-field"><label for="cfEmail">E-mail corporativo <i>*</i></label><input id="cfEmail" name="cfEmail" type="email" placeholder="voce@empresa.com.br" required></div>
+            <div class="cf-field"><label for="cfTel">Telefone / WhatsApp <i>*</i></label><input id="cfTel" name="cfTel" type="tel" placeholder="(00) 00000-0000" required></div>
+            <div class="cf-field cf-full"><label for="cfSit">Sua empresa hoje está... <i>*</i></label>
+              <select id="cfSit" name="cfSit" required>
+                <option value="">Selecione</option>
+                <option>No mercado cativo, avaliando mudar</option>
+                <option>Já no Mercado Livre, sem gestão especializada</option>
+                <option>Outra situação</option>
+              </select>
+            </div>
+            <div class="cf-field cf-full"><label>Tem interesse em</label>
+              <div class="cf-chips">
+                <label class="cf-chip"><input type="checkbox" value="Mercado Livre de Energia"><span>Mercado Livre de Energia</span></label>
+                <label class="cf-chip"><input type="checkbox" value="Análise de faturamento"><span>Análise de faturamento</span></label>
+                <label class="cf-chip"><input type="checkbox" value="Análise energética"><span>Análise energética</span></label>
+                <label class="cf-chip"><input type="checkbox" value="Geração de energia"><span>Geração de energia</span></label>
+                <label class="cf-chip"><input type="checkbox" value="Solut_e Smart"><span>Solut_e Smart</span></label>
+              </div>
+            </div>
+            <div class="cf-field cf-full"><label for="cfMsg">Mensagem</label><textarea id="cfMsg" name="cfMsg" rows="3" placeholder="Conte um pouco sobre sua operação (opcional)"></textarea></div>
+            <label class="cf-consent cf-full"><input type="checkbox" id="cfOk" required><span>Concordo em ser contatado pela Solut_e e com o uso dos meus dados para este atendimento.</span></label>
+          </div>
+          <p class="cf-error" id="cfErr" role="alert"></p>
+          <button type="submit" class="cf-btn">Falar com um especialista <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="ct-form-done" id="ctDone" aria-live="polite">
+          <span class="ct-done-ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <h2>Mensagem enviada!</h2>
+          <p>Obrigado pelo contato. Um especialista da Solut_e vai falar com você em breve.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- PRÓXIMOS PASSOS -->
+  <section style="padding:96px 0;background:var(--paper);">
+    <div style="max-width:1180px;margin:0 auto;padding:0 32px;">
+      <h2 class="reveal" style="font-size:36px;font-style:italic;color:var(--navy);text-align:center;">O que acontece <span class="accent">depois do contato</span></h2>
+      <div class="ns reveal">
+        <div class="ns-rail" aria-hidden="true"><span></span></div>
+        <div class="ns-step" style="--i:0;"><span class="ns-n">01</span><h3>Você envia seus dados</h3><p>Conte o momento da sua empresa e o que você procura.</p></div>
+        <div class="ns-step" style="--i:1;"><span class="ns-n">02</span><h3>Um especialista entra em contato</h3><p>Nossa equipe entende sua operação e tira suas dúvidas.</p></div>
+        <div class="ns-step" style="--i:2;"><span class="ns-n">03</span><h3>Análise e próximos passos</h3><p>Você recebe uma análise da sua situação e as oportunidades identificadas.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESCRITÓRIOS -->
+  <section style="position:relative;overflow:hidden;padding:96px 0;background:linear-gradient(165deg,#0A2160 0%,#152C63 45%,#0D1B42 75%,#050F2E 100%);">
+    <div class="ct-tex" aria-hidden="true"></div>
+    <div class="of-sec-glow" aria-hidden="true"></div>
+    <div style="position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 32px;">
+      <h2 class="reveal" style="font-size:36px;font-style:italic;color:#fff;">Atendemos empresas em <span class="accent">todo o Brasil</span></h2>
+      <p class="reveal" style="--d:.06s;margin-top:14px;font-size:17px;font-weight:700;color:#fff;">Com atendimento presencial e remoto, acompanhamos empresas de qualquer região do país.</p>
+      <p class="reveal" style="--d:.1s;margin-top:10px;font-size:19px;color:rgba(255,255,255,.88);">Estes são os nossos escritórios:</p>
+      <div class="g3 reveal-group" style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px;">
+        <div class="of-card hover-lift">
+          <img src="assets/6b642cc5157ae3ef6c1ccd1db70703a2.jpg" alt="São Paulo – SP">
+          <div class="of-shade"></div>
+          <div class="of-body"><span class="of-tag">Sede</span><h3>São Paulo – SP</h3><p>Rua Leopoldo Couto Magalhães Jr., 1036, <br>Cj 96 e 97 – Itaim Bibi</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Leopoldo%20Couto%20Magalh%C3%A3es%20Jr.%2C%201036%2C%20Itaim%20Bibi%2C%20S%C3%A3o%20Paulo%20-%20SP" target="_blank" rel="noopener" class="of-map">Ver no mapa <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></div>
+        </div>
+        <div class="of-card hover-lift">
+          <img src="assets/665661240a154ed7764733bee2731511.jpg" alt="Salvador – BA">
+          <div class="of-shade"></div>
+          <div class="of-body"><span class="of-tag">Escritório regional</span><h3>Salvador – BA</h3><p>Av. Tancredo Neves, 2539 – CEO Salvador Shopping, <br>Torre Nova Iorque – Caminho das Árvores</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Tancredo%20Neves%2C%202539%2C%20CEO%20Salvador%20Shopping%2C%20Caminho%20das%20%C3%81rvores%2C%20Salvador%20-%20BA" target="_blank" rel="noopener" class="of-map">Ver no mapa <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></div>
+        </div>
+        <div class="of-card hover-lift">
+          <img src="assets/8c9696d9ac2b28c8ae4fa6b3eb5d4e61.jpg" alt="Recife – PE">
+          <div class="of-shade"></div>
+          <div class="of-body"><span class="of-tag">Escritório regional</span><h3>Recife – PE</h3><p>R. Sen. José Henrique, 224 – <br>Torre Alfred Nobel 1602 e 1604, Ilha do Leite</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Senador%20Jos%C3%A9%20Henrique%2C%20224%2C%20Torre%20Alfred%20Nobel%2C%20Ilha%20do%20Leite%2C%20Recife%20-%20PE" target="_blank" rel="noopener" class="of-map">Ver no mapa <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section style="padding:88px 0;background:var(--paper);">
+    <div style="max-width:1180px;margin:0 auto;padding:0 32px;">
+      <h2 class="reveal" style="font-size:30px;font-style:italic;color:var(--navy);text-align:center;margin-bottom:36px;">Perguntas frequentes</h2>
+      <div class="g2" style="display:grid;grid-template-columns:1fr 1fr;gap:0 56px;align-items:start;">
+        <div style="display:flex;flex-direction:column;">
+          <details class="reveal" style="border-bottom:1px solid var(--line-light);padding:18px 0;">
+            <summary style="cursor:pointer;font-size:16px;font-weight:700;color:var(--navy);">A economia é garantida?</summary>
+            <p style="margin-top:10px;font-size:14px;color:var(--muted-ink);">O resultado varia de acordo com o perfil de consumo de cada empresa e com as condições de mercado. A análise prévia mostra o potencial real de economia da sua operação antes de qualquer decisão.</p>
+          </details>
+          <details class="reveal" style="border-bottom:1px solid var(--line-light);padding:18px 0;">
+            <summary style="cursor:pointer;font-size:16px;font-weight:700;color:var(--navy);">Minha empresa já está no Mercado Livre. Ainda faz sentido falar com vocês?</summary>
+            <p style="margin-top:10px;font-size:14px;color:var(--muted-ink);">Sim. Atuamos também na gestão contínua de empresas que já mudaram para o Mercado Livre, cuidando de contratos, exposição e faturamento.</p>
+          </details>
+        </div>
+        <div style="display:flex;flex-direction:column;">
+          <details class="reveal" style="border-bottom:1px solid var(--line-light);padding:18px 0;">
+            <summary style="cursor:pointer;font-size:16px;font-weight:700;color:var(--navy);">É necessário fazer obras ou instalar equipamentos?</summary>
+            <p style="margin-top:10px;font-size:14px;color:var(--muted-ink);">Não necessariamente. A migração para o Mercado Livre de Energia não exige, por si só, obras ou a instalação de novos equipamentos. A Solut_e avalia as características da sua operação e acompanha cada etapa do processo, identificando previamente qualquer adequação que possa ser necessária.</p>
+          </details>
+          <details class="reveal" style="border-bottom:1px solid var(--line-light);padding:18px 0;">
+            <summary style="cursor:pointer;font-size:16px;font-weight:700;color:var(--navy);">Quanto tempo leva para começar a economizar?</summary>
+            <p style="margin-top:10px;font-size:14px;color:var(--muted-ink);">A economia começa a ser percebida a partir do início da operação no Mercado Livre de Energia, após a conclusão da migração.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="padding:56px 0 40px;background:var(--nearblack);">
+    <div style="max-width:1280px;margin:0 auto;padding:0 32px;">
+      <div class="g4" style="display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;">
+        <div>
+          <img src="assets/d7781537ea36465a768f2703843ffe12.png" alt="Solut_e Energia" style="height:30px;width:auto;">
+          <p style="margin-top:16px;font-size:14px;color:var(--muted-onDark);max-width:34ch;">Gestão de energia para empresas em todo o Brasil, do diagnóstico à decisão contínua.</p>
+        </div>
+        <div>
+          <div style="font-size:13px;color:var(--muted-onDark);margin-bottom:12px;">Empresa</div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <a href="sobre.html" style="color:var(--text-onDark);font-size:14px;">Quem somos</a>
+            <a href="contato.html" style="color:var(--text-onDark);font-size:14px;">Contato</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-size:13px;color:var(--muted-onDark);margin-bottom:12px;">Soluções</div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <a href="mercado-livre.html" style="color:var(--text-onDark);font-size:14px;">Mercado Livre</a>
+            <a href="contato.html" style="color:var(--text-onDark);font-size:14px;">Análise de faturamento</a>
+            <a href="contato.html" style="color:var(--text-onDark);font-size:14px;">Geração de energia</a>
+            <a href="smart.html" style="color:var(--text-onDark);font-size:14px;">Solut_e Smart</a>
+<a href="radar.html" style="color:var(--text-onDark);font-size:14px;">Radar</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-size:13px;color:var(--muted-onDark);margin-bottom:12px;">Onde estamos</div>
+          <p style="font-size:14px;color:var(--muted-onDark);">Sede em São Paulo</p>
+          <div style="font-size:13px;color:var(--muted-onDark);margin-top:16px;margin-bottom:8px;">Escritórios</div>
+          <p style="font-size:14px;color:var(--muted-onDark);">Salvador, Bahia<br>Recife, Pernambuco</p>
+          <div style="display:flex;gap:12px;margin-top:16px;">
+            <a href="https://www.instagram.com/solut_eenergia/" aria-label="Instagram" style="display:flex;align-items:center;justify-content:center;width:34px;height:34px;border:1px solid var(--line-dark);border-radius:8px;color:var(--text-onDark);">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/solut-eenergia/" aria-label="LinkedIn" style="display:flex;align-items:center;justify-content:center;width:34px;height:34px;border:1px solid var(--line-dark);border-radius:8px;color:var(--text-onDark);">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5zM3 9.5h4V21H3zM9 9.5h3.8v1.56h.05c.53-.98 1.83-2.02 3.77-2.02 4.03 0 4.77 2.58 4.77 5.94V21h-4v-5.6c0-1.34-.02-3.06-1.86-3.06-1.87 0-2.16 1.46-2.16 2.97V21H9z"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <p style="margin-top:48px;font-size:13px;color:var(--muted-onDark);">© 2026 Solut_e Energia. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</div>
+<script data-dc-script data-props='{}'>
+class DCLogic {
+  constructor() {
+    const self = this;
+    requestAnimationFrame(() => { if (self.componentDidMount) self.componentDidMount(); });
+  }
+}
+
+class Component extends DCLogic {
+  componentDidMount() {
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.setupContact();
+    const revealEls = document.querySelectorAll('.reveal, .reveal-group');
+    if (reduced) { revealEls.forEach((el) => el.classList.add('in-view')); return; }
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          revealObs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach((el) => revealObs.observe(el));
+  }
+  setupContact() {
+    const form = document.getElementById('ctForm');
+    if (!form) return;
+    const sit = document.getElementById('cfSit');
+    const doors = Array.from(document.querySelectorAll('.ct-door'));
+    const syncDoors = () => doors.forEach((d) => d.setAttribute('aria-checked', String(d.dataset.sit === sit.value)));
+    doors.forEach((d) => d.addEventListener('click', () => {
+      sit.value = d.dataset.sit; syncDoors();
+      sit.classList.remove('is-bad');
+      if (window.innerWidth < 900) form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      else document.getElementById('cfNome').focus({ preventScroll: true });
+    }));
+    sit.addEventListener('change', syncDoors);
+    const err = document.getElementById('cfErr');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const req = Array.from(form.querySelectorAll('[required]'));
+      let bad = [];
+      req.forEach((el) => {
+        const ok = el.type === 'checkbox' ? el.checked : (el.type === 'email' ? /.+@.+\..+/.test(el.value.trim()) : el.value.trim() !== '');
+        el.classList.toggle('is-bad', !ok && el.type !== 'checkbox');
+        if (!ok) bad.push(el);
+      });
+      if (bad.length) {
+        const b = bad[0];
+        err.textContent = b.type === 'checkbox' ? 'Para continuar, aceite o contato da Solut_e.' : (b.type === 'email' ? 'Informe um e-mail válido.' : 'Preencha os campos obrigatórios.');
+        b.focus(); return;
+      }
+      err.textContent = '';
+      form.classList.add('is-done');
+    });
+    form.querySelectorAll('input,select,textarea').forEach((el) => el.addEventListener('input', () => el.classList.remove('is-bad')));
+  }
+  renderVals() { return {}; }
+}
+
+new Component();
+</script>
+<script src="menu.js" defer></script>
+</body>
+</html>
+

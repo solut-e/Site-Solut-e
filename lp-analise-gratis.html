@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <title>Análise gratuita da sua conta de energia | Solut_e Energia</title>
+  <meta name="description" content="Peça uma análise gratuita da sua fatura e descubra quanto sua empresa pode economizar com o Mercado Livre de Energia.">
+  <link rel="icon" type="image/png" href="assets/050afb3ffc99fc9e6061672a8b72f3fa.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <style>
+    :root{
+      --navy:#152C63; --navy2:#0D1B42; --nearblack:#090C14;
+      --orange:#FF5A1F; --blue-tech:#2F6FED; --paper:#F4F1EC;
+      --ink:#12182B; --muted-ink:#5B6072; --line-light:#E1DBCF;
+      --text-onDark:#EEF1FA; --muted-onDark:#9AA4C4; --line-dark:#2B3E7C;
+    }
+    *{box-sizing:border-box;}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.55;padding-bottom:0;}
+    h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;margin:0;font-weight:600;}
+    p{margin:0;}
+    .mono{font-family:'IBM Plex Mono',monospace;}
+    a{color:var(--blue-tech);text-decoration:none;}
+    button{font-family:inherit;cursor:pointer;}
+    input,select{font-family:inherit;}
+    a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--orange);outline-offset:3px;}
+    details summary{cursor:pointer;list-style:none;}
+    details summary::-webkit-details-marker{display:none;}
+    details[open] .chev{transform:rotate(45deg);}
+    .chev{transition:transform .2s ease;}
+    .sticky-cta{display:none;}
+    @media (max-width:900px){
+      .hero-grid{grid-template-columns:1fr !important;}
+      .stats-grid{grid-template-columns:1fr 1fr !important;}
+      .sec-grid{grid-template-columns:1fr !important;}
+      .form-grid{grid-template-columns:1fr !important;}
+      body{padding-bottom:76px;}
+      .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--orange);padding:12px 16px;justify-content:center;box-shadow:0 -4px 16px rgba(0,0,0,.25);}
+    }
+    @media (max-width:480px){
+      header > div{padding-left:20px !important;padding-right:20px !important;gap:10px !important;}
+      header .lp-brand-ic{width:22px !important;height:22px !important;}
+      header .lp-brand-txt{font-size:14px !important;}
+      header .lp-brand-grp{gap:6px !important;}
+      header a[href="#form"]{font-size:12px !important;padding:8px 12px !important;}
+    }
+  </style>
+
+</head>
+<body>
+
+<div style="width:100%;min-height:100%;background:var(--paper);">
+
+  <!-- HEADER — sem menu, propositalmente -->
+  <header style="background:var(--navy);">
+    <div style="max-width:1180px;margin:0 auto;padding:16px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px;">
+      <div class="lp-brand-grp" style="display:flex;align-items:center;gap:10px;">
+        <svg class="lp-brand-ic" width="30" height="30" viewBox="0 0 34 34" fill="none"><circle cx="17" cy="17" r="15.5" stroke="#fff" stroke-width="1.6"></circle><path d="M18.5 8 L11.5 18.5 H16.5 L15 26 L23 15 H17.5 L18.5 8 Z" fill="#fff"></path></svg>
+        <span class="lp-brand-txt" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;color:#fff;letter-spacing:-0.02em;">solut_e energia</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:18px;">
+        <a href="tel:08005580092" class="mono" style="color:var(--text-onDark);font-size:14px;display:none;">0800 558 0092</a>
+        <a href="#form" style="background:var(--orange);color:#fff;font-weight:600;font-size:14px;padding:10px 18px;border-radius:8px;white-space:nowrap;">Quero minha análise grátis</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO + FORM ACIMA DA DOBRA -->
+  <section style="padding:56px 0 0;background:linear-gradient(180deg, var(--navy) 0%, var(--navy2) 100%);">
+    <div class="hero-grid" style="max-width:1180px;margin:0 auto;padding:0 32px 56px;display:grid;grid-template-columns:1.05fr 0.95fr;gap:56px;align-items:start;">
+      <div>
+        <div style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-dark);border-radius:999px;padding:6px 14px;margin-bottom:22px;">
+          <span class="mono" style="font-size:12px;color:var(--muted-onDark);">+25 anos ajudando empresas a pagar menos por energia</span>
+        </div>
+        <h1 style="font-size:38px;line-height:1.16;letter-spacing:-0.01em;color:#fff;">Reduza até 30% da sua conta de energia — sem obras, sem risco</h1>
+        <p style="margin-top:18px;color:var(--muted-onDark);font-size:16px;max-width:46ch;">Peça uma análise gratuita da sua fatura e descubra, em poucos dias, quanto sua empresa pode economizar mudando para o Mercado Livre de Energia.</p>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-top:26px;">
+          <div style="display:flex;gap:10px;align-items:center;"><span style="color:var(--orange);font-weight:700;">✓</span><span style="font-size:15px;color:#fff;">Análise 100% gratuita e sem compromisso</span></div>
+          <div style="display:flex;gap:10px;align-items:center;"><span style="color:var(--orange);font-weight:700;">✓</span><span style="font-size:15px;color:#fff;">Sem obras nem troca de equipamentos</span></div>
+          <div style="display:flex;gap:10px;align-items:center;"><span style="color:var(--orange);font-weight:700;">✓</span><span style="font-size:15px;color:#fff;">Acompanhamento contínuo por um gestor dedicado</span></div>
+        </div>
+        <div style="display:flex;gap:24px;margin-top:32px;flex-wrap:wrap;">
+          <div><div class="mono" style="font-size:20px;color:var(--orange);">25+</div><div style="font-size:12px;color:var(--muted-onDark);">anos de atuação</div></div>
+          <div><div class="mono" style="font-size:20px;color:var(--orange);">300+</div><div style="font-size:12px;color:var(--muted-onDark);">marcas atendidas</div></div>
+          <div><div class="mono" style="font-size:20px;color:var(--orange);">R$200MM+</div><div style="font-size:12px;color:var(--muted-onDark);">já economizados</div></div>
+        </div>
+      </div>
+
+      <form id="form" style="background:#fff;border-radius:14px;padding:28px;box-shadow:0 20px 50px rgba(0,0,0,.25);">
+        <h2 style="font-size:19px;color:var(--navy);">Quero minha análise gratuita</h2>
+        <p style="font-size:13px;color:var(--muted-ink);margin-top:6px;">Resposta em até 72h. Sem compromisso.</p>
+        <div style="display:flex;flex-direction:column;gap:14px;margin-top:18px;">
+          <div style="display:flex;flex-direction:column;gap:5px;"><label for="f-nome" style="font-size:12px;color:var(--muted-ink);">Nome</label><input id="f-nome" name="nome" type="text" style="background:var(--paper);border:1px solid var(--line-light);border-radius:8px;padding:11px 12px;font-size:14px;"></div>
+          <div style="display:flex;flex-direction:column;gap:5px;"><label for="f-telefone" style="font-size:12px;color:var(--muted-ink);">Telefone</label><input id="f-telefone" name="telefone" type="tel" style="background:var(--paper);border:1px solid var(--line-light);border-radius:8px;padding:11px 12px;font-size:14px;"></div>
+          <div style="display:flex;flex-direction:column;gap:5px;"><label for="f-email" style="font-size:12px;color:var(--muted-ink);">E-mail</label><input id="f-email" name="email" type="email" style="background:var(--paper);border:1px solid var(--line-light);border-radius:8px;padding:11px 12px;font-size:14px;"></div>
+          <div style="display:flex;flex-direction:column;gap:5px;"><label for="f-empresa" style="font-size:12px;color:var(--muted-ink);">Empresa</label><input id="f-empresa" name="empresa" type="text" style="background:var(--paper);border:1px solid var(--line-light);border-radius:8px;padding:11px 12px;font-size:14px;"></div>
+          <div class="form-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+            <div style="display:flex;flex-direction:column;gap:5px;">
+              <label for="f-estado" style="font-size:12px;color:var(--muted-ink);">Estado</label>
+              <select id="f-estado" name="estado" style="background:var(--paper);border:1px solid var(--line-light);border-radius:8px;padding:11px 12px;font-size:14px;">
+                <option>Selecione</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option>
+              </select>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:5px;">
+              <label for="f-gasto" style="font-size:12px;color:var(--muted-ink);">Gasto mensal</label>
+              <select id="f-gasto" name="gasto" style="background:var(--paper);border:1px solid var(--line-light);border-radius:8px;padding:11px 12px;font-size:14px;">
+                <option>Selecione</option><option>Até R$ 8.000,00</option><option>De R$ 8.000,01 a R$ 25.000,00</option><option>De R$ 25.000,01 a R$ 40.000,00</option><option>Acima de R$ 40.000,00</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <button type="button" style="width:100%;margin-top:18px;background:var(--orange);color:#fff;font-weight:600;font-size:15px;padding:14px 26px;border-radius:8px;border:none;">Quero minha análise grátis</button>
+        <p style="font-size:11px;color:var(--muted-ink);margin-top:10px;text-align:center;">Seus dados estão protegidos. <a href="#" style="color:var(--muted-ink);text-decoration:underline;">Política de privacidade</a></p>
+      </form>
+    </div>
+
+    <div style="border-top:1px solid var(--line-dark);background:var(--navy2);">
+      <div class="stats-grid" style="max-width:1180px;margin:0 auto;padding:26px 32px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;">
+        <div><div class="mono" style="font-size:22px;color:#fff;">25+ anos</div><div style="font-size:12px;color:var(--muted-onDark);margin-top:4px;">de experiência no setor elétrico</div></div>
+        <div><div class="mono" style="font-size:22px;color:#fff;">300+ marcas</div><div style="font-size:12px;color:var(--muted-onDark);margin-top:4px;">já atendidas em todo o Brasil</div></div>
+        <div><div class="mono" style="font-size:22px;color:#fff;">R$200MM+</div><div style="font-size:12px;color:var(--muted-onDark);margin-top:4px;">economizados com nossa gestão</div></div>
+        <div><div class="mono" style="font-size:22px;color:#fff;">até 30%</div><div style="font-size:12px;color:var(--muted-onDark);margin-top:4px;">de redução média na conta</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUE A SOLUT_E -->
+  <section style="padding:80px 0;background:var(--paper);">
+    <div style="max-width:1180px;margin:0 auto;padding:0 32px;">
+      <h2 style="font-size:28px;color:var(--navy);max-width:24ch;">Por que empresas escolhem a Solut_e</h2>
+      <div class="sec-grid" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px;">
+        <div style="background:#fff;border:1px solid var(--line-light);border-radius:12px;padding:22px;"><h3 style="font-size:15px;color:var(--navy);">Redução real de custos</h3><p style="font-size:13px;color:var(--muted-ink);margin-top:8px;">Economia média de até 30% na conta, com previsibilidade comprovada.</p></div>
+        <div style="background:#fff;border:1px solid var(--line-light);border-radius:12px;padding:22px;"><h3 style="font-size:15px;color:var(--navy);">Segurança contratual</h3><p style="font-size:13px;color:var(--muted-ink);margin-top:8px;">Contratos personalizados e suporte jurídico especializado.</p></div>
+        <div style="background:#fff;border:1px solid var(--line-light);border-radius:12px;padding:22px;"><h3 style="font-size:15px;color:var(--navy);">Auditoria especializada</h3><p style="font-size:13px;color:var(--muted-ink);margin-top:8px;">Identificação de inconsistências e ajustes técnicos na fatura.</p></div>
+        <div style="background:#fff;border:1px solid var(--line-light);border-radius:12px;padding:22px;"><h3 style="font-size:15px;color:var(--navy);">Acompanhamento contínuo</h3><p style="font-size:13px;color:var(--muted-ink);margin-top:8px;">Relatórios claros e suporte ativo após a mudança.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section style="padding:80px 0;background:var(--navy);">
+    <div style="max-width:1180px;margin:0 auto;padding:0 32px;">
+      <h2 style="font-size:28px;color:#fff;max-width:24ch;">Da fatura ao resultado, em 4 passos</h2>
+      <div class="sec-grid" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px;">
+        <div><div class="mono" style="width:32px;height:32px;border-radius:50%;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;">01</div><h3 style="font-size:15px;margin-top:12px;color:#fff;">Você envia sua fatura</h3></div>
+        <div><div class="mono" style="width:32px;height:32px;border-radius:50%;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;">02</div><h3 style="font-size:15px;margin-top:12px;color:#fff;">Diagnóstico gratuito</h3></div>
+        <div><div class="mono" style="width:32px;height:32px;border-radius:50%;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;">03</div><h3 style="font-size:15px;margin-top:12px;color:#fff;">Cuidamos da mudança</h3></div>
+        <div><div class="mono" style="width:32px;height:32px;border-radius:50%;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;">04</div><h3 style="font-size:15px;margin-top:12px;color:#fff;">Acompanhamento contínuo</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROVA SOCIAL -->
+  <section style="padding:72px 0;background:var(--paper);">
+    <div style="max-width:900px;margin:0 auto;padding:0 32px;text-align:center;">
+      <div class="mono" style="font-size:32px;color:var(--navy);">+300 empresas</div>
+      <p style="font-size:15px;color:var(--muted-ink);margin-top:6px;">em todo o Brasil já confiam na gestão de energia da Solut_e</p>
+      <div style="margin-top:32px;background:#fff;border:1px solid var(--line-light);border-radius:12px;padding:28px;text-align:left;">
+        <p style="font-size:16px;color:var(--ink);font-style:italic;">"[Depoimento a confirmar com a equipe Solut_e — espaço reservado para um case real de cliente.]"</p>
+        <p style="font-size:13px;color:var(--muted-ink);margin-top:12px;">— [Nome, cargo e empresa a confirmar]</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ — quebra de objeção -->
+  <section style="padding:80px 0;background:var(--paper);border-top:1px solid var(--line-light);">
+    <div style="max-width:720px;margin:0 auto;padding:0 32px;">
+      <h2 style="font-size:26px;color:var(--navy);">Ainda com dúvidas?</h2>
+      <div style="margin-top:24px;display:flex;flex-direction:column;">
+        <details style="border-bottom:1px solid var(--line-light);padding:16px 0;">
+          <summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;"><span style="font-size:15px;">A economia é garantida?</span><span class="chev mono" style="color:var(--muted-ink);flex-shrink:0;">+</span></summary>
+          <p style="margin-top:10px;color:var(--muted-ink);font-size:14px;">[Conteúdo a confirmar — hoje a economia média divulgada é de até 30%.]</p>
+        </details>
+        <details style="border-bottom:1px solid var(--line-light);padding:16px 0;">
+          <summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;"><span style="font-size:15px;">É necessário fazer obras ou instalar equipamentos?</span><span class="chev mono" style="color:var(--muted-ink);flex-shrink:0;">+</span></summary>
+          <p style="margin-top:10px;color:var(--muted-ink);font-size:14px;">[Conteúdo a confirmar com a equipe Solut_e.]</p>
+        </details>
+        <details style="border-bottom:1px solid var(--line-light);padding:16px 0;">
+          <summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;"><span style="font-size:15px;">Qual o valor do serviço da Solut_e?</span><span class="chev mono" style="color:var(--muted-ink);flex-shrink:0;">+</span></summary>
+          <p style="margin-top:10px;color:var(--muted-ink);font-size:14px;">[Conteúdo a confirmar — modelo comercial.]</p>
+        </details>
+        <details style="border-bottom:1px solid var(--line-light);padding:16px 0;">
+          <summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;"><span style="font-size:15px;">Quanto tempo leva para começar a economizar?</span><span class="chev mono" style="color:var(--muted-ink);flex-shrink:0;">+</span></summary>
+          <p style="margin-top:10px;color:var(--muted-ink);font-size:14px;">[Conteúdo a confirmar — o processo completo leva em média 6 meses.]</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section style="padding:72px 0;background:var(--navy);text-align:center;">
+    <div style="max-width:640px;margin:0 auto;padding:0 32px;">
+      <h2 style="font-size:26px;color:#fff;">Peça agora sua análise gratuita</h2>
+      <p style="margin-top:12px;color:var(--muted-onDark);font-size:15px;">Sem compromisso. Resposta em até 72h.</p>
+      <a href="#form" style="display:inline-flex;margin-top:24px;background:var(--orange);color:#fff;font-weight:600;font-size:15px;padding:14px 30px;border-radius:8px;">Quero minha análise grátis</a>
+    </div>
+  </section>
+
+  <!-- FOOTER MÍNIMO -->
+  <footer style="padding:32px 0;background:var(--navy2);">
+    <div style="max-width:1180px;margin:0 auto;padding:0 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+      <span style="font-size:13px;color:var(--muted-onDark);">© 2026 Solut_e Energia · <a href="#" style="color:var(--muted-onDark);text-decoration:underline;">Política de privacidade</a></span>
+      <span class="mono" style="font-size:13px;color:var(--orange);">0800 558 0092</span>
+      <a href="index.html" style="font-size:12px;color:var(--muted-onDark);">Voltar ao site institucional</a>
+    </div>
+  </footer>
+
+</div>
+
+<!-- BARRA FIXA MOBILE -->
+<div class="sticky-cta">
+  <a href="#form" style="background:var(--navy);color:#fff;font-weight:600;font-size:14px;padding:12px 24px;border-radius:8px;">Quero minha análise grátis</a>
+</div>
+
+<script data-dc-script data-props='{}'>
+class DCLogic {
+  constructor() {
+    const self = this;
+    requestAnimationFrame(() => { if (self.componentDidMount) self.componentDidMount(); });
+  }
+}
+
+class Component extends DCLogic { renderVals() { return {}; } }
+
+new Component();
+</script>
+</body>
+</html>

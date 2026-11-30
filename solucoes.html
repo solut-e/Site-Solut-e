@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <title>Soluções | Solut_e Energia</title>
+  <meta name="description" content="Conheça as soluções da Solut_e Energia em gestão de energia elétrica para empresas.">
+  <link rel="icon" type="image/png" href="assets/050afb3ffc99fc9e6061672a8b72f3fa.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <style>
+    
+    @font-face{font-family:'Neurial Grotesk';src:url('assets/a154e740c79ab64238a800dfc5b13f65.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;}
+    @font-face{font-family:'Neurial Grotesk';src:url('assets/55fdf49aa82eaceedaf6514f8810a81b.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap;}
+    @font-face{font-family:'Neurial Grotesk';src:url('assets/915ed93a5af703af7620ad2241628b51.woff2') format('woff2');font-weight:500;font-style:italic;font-display:swap;}
+    @font-face{font-family:'Neurial Grotesk';src:url('assets/66e5d960291ab1b58d609de5a055993d.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap;}
+    @font-face{font-family:'Neurial Grotesk';src:url('assets/7d1d4a8cc87886f5ee2ab1e5d0934087.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap;}
+
+    
+    :root{
+      --navy:#152C63; --navy2:#0D1B42; --nearblack:#090C14;
+      --orange:#FF4E1F; --blue-tech:#2F6FED; --paper:#F4F1EC;
+      --ink:#12182B; --muted-ink:#5B6072; --line-light:#E1DBCF;
+      --text-onDark:#EEF1FA; --muted-onDark:#9AA4C4; --line-dark:#2B3E7C;
+    }
+    *{box-sizing:border-box;}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:'Neurial Grotesk',system-ui,sans-serif;font-size:16px;line-height:1.55;}
+    h1,h2,h3{font-family:'Neurial Grotesk',system-ui,sans-serif;margin:0;font-weight:700;}
+    p{margin:0;}
+    .mono{font-family:'IBM Plex Mono',monospace;}
+    .accent{font-family:'Neurial Grotesk',sans-serif;font-style:italic;font-weight:500;color:var(--orange);}
+    a{color:var(--blue-tech);text-decoration:none;}
+    button{font-family:inherit;cursor:pointer;}
+    ::selection{background:var(--orange);color:#fff;}
+    a:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-offset:3px;}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.16,.8,.3,1),transform .7s cubic-bezier(.16,.8,.3,1);transition-delay:var(--d,0s);}
+    .reveal.in-view{opacity:1;transform:translateY(0);}
+    .reveal-group > *{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.16,.8,.3,1),transform .7s cubic-bezier(.16,.8,.3,1);}
+    .reveal-group.in-view > *{opacity:1;transform:translateY(0);}
+    .reveal-group > *:nth-child(1){transition-delay:0s}
+    .reveal-group > *:nth-child(2){transition-delay:.08s}
+    .reveal-group > *:nth-child(3){transition-delay:.16s}
+    .reveal-group > *:nth-child(4){transition-delay:.24s}
+    .reveal-group > *:nth-child(5){transition-delay:.32s}
+    .drop-group > *{opacity:0;transform:translateY(-50px);transition:opacity .7s cubic-bezier(.16,.8,.3,1),transform .7s cubic-bezier(.16,.8,.3,1);}
+    .drop-group.in-view > *{opacity:1;transform:translateY(0);}
+    .drop-group > *:nth-child(1){transition-delay:0s}
+    .drop-group > *:nth-child(2){transition-delay:.1s}
+    .drop-group > *:nth-child(3){transition-delay:.2s}
+    .drop-group > *:nth-child(4){transition-delay:.3s}
+    .drop-group > *:nth-child(5){transition-delay:.4s}
+    .hover-lift{transition:transform .3s cubic-bezier(.16,.8,.3,1),box-shadow .3s ease,border-color .3s ease;}
+    .step-rise{opacity:0;transform:translateY(70px);transition:opacity .8s cubic-bezier(.16,.8,.3,1),transform .8s cubic-bezier(.16,.8,.3,1);}
+    .reveal-group.in-view .step-rise,.step-rise.in-view{opacity:1;transform:translateY(0);}
+    .sol-desc{opacity:0;max-height:0;margin-top:0 !important;overflow:hidden;transition:opacity .35s ease,max-height .35s ease,margin-top .35s ease;}
+    .hover-lift:hover .sol-desc{opacity:1;max-height:200px;margin-top:8px !important;}
+    .hover-lift:hover{transform:translateY(-4px);}
+    @media (prefers-reduced-motion: reduce){
+      .reveal,.reveal-group > *,.drop-group > *,.step-rise{transition:none;opacity:1;transform:none;}
+      .hover-lift{transition:none;}
+    }
+    @media (max-width:900px){
+      .g2 > *, .g3 > *{grid-column:auto !important;}
+      .smart-desc{white-space:normal !important;}
+      .g2{grid-template-columns:1fr !important;}
+      .g3{grid-template-columns:1fr !important;}
+      .g4{grid-template-columns:1fr 1fr !important;}
+      .g5{grid-template-columns:1fr 1fr !important;}
+      .nav-links{display:none !important;}
+    }
+    @media (max-width:560px){
+      .hdr-cta{display:none !important;}
+      .g4{grid-template-columns:1fr !important;}
+      .g5{grid-template-columns:1fr !important;}
+    }
+
+    
+      #sol-faturamento,#sol-energetica,#sol-geracao{scroll-margin-top:120px;}
+    #sol-faturamento:target,#sol-energetica:target,#sol-geracao:target{box-shadow:0 0 0 2px var(--orange),0 20px 40px rgba(0,0,0,.25);}
+</style>
+
+</head>
+<body>
+
+<div style="width:100%;min-height:100%;background:var(--paper);">
+
+  <!-- HERO -->
+  <section style="position:relative;overflow:hidden;padding:72px 0 88px;background:var(--nearblack);">
+    <!-- CABEÇALHO -->
+    <div style="position:absolute;top:0;left:0;right:0;z-index:3;padding:24px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+    <a href="index.html" style="display:flex;align-items:center;">
+      <img src="assets/d7781537ea36465a768f2703843ffe12.png" alt="Solut_e Energia" style="height:34px;width:auto;">
+    </a>
+    <div style="background:rgba(9,12,20,.55);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:6px 6px 6px 26px;display:flex;align-items:center;gap:30px;">
+      <nav class="nav-links" style="display:flex;gap:22px;">
+        <a href="index.html" style="color:rgba(255,255,255,.65);font-size:15px;">Início</a>
+        <a href="sobre.html" style="color:rgba(255,255,255,.65);font-size:15px;">Solut_e</a>
+        <a href="mercado-livre.html" style="color:rgba(255,255,255,.65);font-size:15px;">Mercado Livre</a>
+        <a href="smart.html" style="color:rgba(255,255,255,.65);font-size:15px;">Smart</a>
+        <a href="radar.html" style="color:rgba(255,255,255,.65);font-size:15px;">Radar</a>
+        <a href="contato.html" style="color:rgba(255,255,255,.65);font-size:15px;">Contato</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:8px;">
+        <a href="https://www.solut-esmart.com.br/login" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:6px;background:linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.28) 100%), var(--blue-tech);color:#fff;font-weight:700;font-size:13px;padding:5px 14px 5px 5px;border-radius:999px;white-space:nowrap;">
+          <img src="assets/6ab156e59e2d603b7985a0f357e76b7b.png" alt="" style="width:22px;height:22px;border-radius:999px;">
+          Portal do Cliente
+        </a>
+      </div>
+    </div>
+    </div>
+
+    <div style="position:absolute;top:-180px;left:50%;transform:translateX(-50%);width:900px;height:600px;background:radial-gradient(ellipse at center, rgba(255,78,31,.16) 0%, rgba(47,111,237,.10) 45%, rgba(0,0,0,0) 75%);pointer-events:none;"></div>
+    <div style="position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 32px;">
+      <h1 class="reveal" style="font-size:44px;line-height:1.1;font-style:italic;color:#fff;">Uma gestão de energia pensada<br>para a realidade da sua empresa</h1>
+
+      <div class="g5 reveal-group" style="display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:64px;align-items:start;">
+        <div class="reveal step-rise" style="--d:0.00s;margin-top:0px;">
+          <span style="font-family:'Neurial Grotesk',sans-serif;font-size:44px;font-weight:700;line-height:1;background:linear-gradient(135deg, var(--orange), #B23112);-webkit-background-clip:text;background-clip:text;color:transparent;">01</span>
+          <div style="display:block;width:100%;box-sizing:border-box;background:linear-gradient(135deg, var(--orange), #B23112);border-radius:6px;padding:8px 12px;margin-top:12px;">
+            <h3 style="font-size:14px;font-weight:700;font-style:italic;color:#fff;">Diagnóstico</h3>
+          </div>
+          <p style="font-size:13px;color:#fff;margin-top:10px;line-height:1.5;">Entendemos como sua empresa consome, contrata e paga pela energia.</p>
+        </div>
+        <div class="reveal step-rise" style="--d:0.08s;margin-top:60px;">
+          <span style="font-family:'Neurial Grotesk',sans-serif;font-size:44px;font-weight:700;line-height:1;background:linear-gradient(135deg, var(--blue-tech), #1B3E8C);-webkit-background-clip:text;background-clip:text;color:transparent;">02</span>
+          <div style="display:block;width:100%;box-sizing:border-box;background:linear-gradient(135deg, var(--blue-tech), #1B3E8C);border-radius:6px;padding:8px 12px;margin-top:12px;">
+            <h3 style="font-size:14px;font-weight:700;font-style:italic;color:#fff;">Estratégia</h3>
+          </div>
+          <p style="font-size:13px;color:#fff;margin-top:10px;line-height:1.5;">Avaliamos cenários e oportunidades no mercado, consumo e contratos.</p>
+        </div>
+        <div class="reveal step-rise" style="--d:0.16s;margin-top:0px;">
+          <span style="font-family:'Neurial Grotesk',sans-serif;font-size:44px;font-weight:700;line-height:1;background:linear-gradient(135deg, var(--orange), #B23112);-webkit-background-clip:text;background-clip:text;color:transparent;">03</span>
+          <div style="display:block;width:100%;box-sizing:border-box;background:linear-gradient(135deg, var(--orange), #B23112);border-radius:6px;padding:8px 12px;margin-top:12px;">
+            <h3 style="font-size:14px;font-weight:700;font-style:italic;color:#fff;">Contratação</h3>
+          </div>
+          <p style="font-size:13px;color:#fff;margin-top:10px;line-height:1.5;">Apoiamos decisões de compra e negociação de energia.</p>
+        </div>
+        <div class="reveal step-rise" style="--d:0.24s;margin-top:60px;">
+          <span style="font-family:'Neurial Grotesk',sans-serif;font-size:44px;font-weight:700;line-height:1;background:linear-gradient(135deg, var(--blue-tech), #1B3E8C);-webkit-background-clip:text;background-clip:text;color:transparent;">04</span>
+          <div style="display:block;width:100%;box-sizing:border-box;background:linear-gradient(135deg, var(--blue-tech), #1B3E8C);border-radius:6px;padding:8px 12px;margin-top:12px;">
+            <h3 style="font-size:14px;font-weight:700;font-style:italic;color:#fff;">Gestão</h3>
+          </div>
+          <p style="font-size:13px;color:#fff;margin-top:10px;line-height:1.5;">Acompanhamos a operação e os contratos continuamente.</p>
+        </div>
+        <div class="reveal step-rise" style="--d:0.32s;margin-top:0px;">
+          <span style="font-family:'Neurial Grotesk',sans-serif;font-size:44px;font-weight:700;line-height:1;background:linear-gradient(135deg, var(--orange), #B23112);-webkit-background-clip:text;background-clip:text;color:transparent;">05</span>
+          <div style="display:block;width:100%;box-sizing:border-box;background:linear-gradient(135deg, var(--orange), #B23112);border-radius:6px;padding:8px 12px;margin-top:12px;">
+            <h3 style="font-size:14px;font-weight:700;font-style:italic;color:#fff;">Inteligência</h3>
+          </div>
+          <p style="font-size:13px;color:#fff;margin-top:10px;line-height:1.5;">Transformamos dados de consumo em informação para decisões.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUÇÕES -->
+  <section style="padding:88px 0;background:var(--paper);">
+    <div style="max-width:1180px;margin:0 auto;padding:0 32px;">
+      <h2 class="reveal" style="font-size:30px;font-style:italic;color:var(--navy);max-width:22ch;">Nossas soluções</h2>
+      <div class="g2 reveal-group" style="display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:36px;">
+
+        <a id="sol-faturamento" href="contato.html" class="reveal hover-lift step-rise" style="--d:0s;position:relative;overflow:hidden;display:block;border:1px solid var(--line-dark);border-radius:16px;padding:26px;">
+          <img src="assets/f2f2d895c1262d620f3bf47fd10dabb4.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;">
+          <div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(13,27,66,.45) 0%, rgba(9,12,20,.88) 100%);z-index:1;"></div>
+          <div style="position:relative;z-index:2;">
+            <span style="display:inline-block;background:rgba(21,44,99,.7);color:#fff;font-size:12px;padding:5px 12px;border-radius:999px;">Auditoria</span>
+            <h3 style="font-size:18px;color:#fff;margin-top:14px;">Análise de faturamento</h3>
+            <p style="font-size:14px;color:#fff;margin-top:8px;">Conferência detalhada dos custos com energia, demanda e tributos, com projeções para o planejamento.</p>
+            <span style="display:inline-block;margin-top:14px;font-size:13px;font-weight:700;color:var(--orange);">Saiba mais →</span>
+          </div>
+        </a>
+
+        <a id="sol-energetica" href="contato.html" class="reveal hover-lift step-rise" style="--d:.08s;position:relative;overflow:hidden;display:block;border:1px solid var(--line-dark);border-radius:16px;padding:26px;">
+          <img src="assets/7affbb759047ddf8ed87c33492c24f3e.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;">
+          <div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(13,27,66,.45) 0%, rgba(9,12,20,.88) 100%);z-index:1;"></div>
+          <div style="position:relative;z-index:2;">
+            <span style="display:inline-block;background:rgba(21,44,99,.7);color:#fff;font-size:12px;padding:5px 12px;border-radius:999px;">Estratégia</span>
+            <h3 style="font-size:18px;color:#fff;margin-top:14px;">Análise energética</h3>
+            <p style="font-size:14px;color:#fff;margin-top:8px;">Avaliação estratégica das opções de compra de menor custo, com base em cenários regulatórios e comerciais.</p>
+            <span style="display:inline-block;margin-top:14px;font-size:13px;font-weight:700;color:var(--orange);">Saiba mais →</span>
+          </div>
+        </a>
+
+        <a href="mercado-livre.html" class="reveal hover-lift step-rise" style="--d:.16s;position:relative;overflow:hidden;display:block;border:1px solid var(--line-dark);border-radius:16px;padding:26px;">
+          <img src="assets/170860ca3b1619d6460854673ae1ef10.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;">
+          <div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(13,27,66,.45) 0%, rgba(9,12,20,.88) 100%);z-index:1;"></div>
+          <div style="position:relative;z-index:2;">
+            <span style="display:inline-block;background:rgba(21,44,99,.7);color:#fff;font-size:12px;padding:5px 12px;border-radius:999px;">Mercado</span>
+            <h3 style="font-size:18px;color:#fff;margin-top:14px;">Mercado Livre de energia</h3>
+            <p style="font-size:14px;color:#fff;margin-top:8px;">Assessoria completa para aquisição de energia diretamente de geradores e fornecedores, com previsibilidade.</p>
+            <span style="display:inline-block;margin-top:14px;font-size:13px;font-weight:700;color:var(--orange);">Saiba mais →</span>
+          </div>
+        </a>
+
+        <a id="sol-geracao" href="contato.html" class="reveal hover-lift step-rise" style="--d:0s;position:relative;overflow:hidden;display:block;border:1px solid var(--line-dark);border-radius:16px;padding:26px;">
+          <img src="assets/5d9b2c22232aa834910e378b76adb0c5.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;">
+          <div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(13,27,66,.45) 0%, rgba(9,12,20,.88) 100%);z-index:1;"></div>
+          <div style="position:relative;z-index:2;">
+            <span style="display:inline-block;background:rgba(21,44,99,.7);color:#fff;font-size:12px;padding:5px 12px;border-radius:999px;">Geração</span>
+            <h3 style="font-size:18px;color:#fff;margin-top:14px;">Geração de energia</h3>
+            <p style="font-size:14px;color:#fff;margin-top:8px;">Estudos de viabilidade e implantação de projetos solares e renováveis, para consumidores livres e cativos.</p>
+            <span style="display:inline-block;margin-top:14px;font-size:13px;font-weight:700;color:var(--orange);">Saiba mais →</span>
+          </div>
+        </a>
+
+        <a href="smart.html" class="reveal hover-lift step-rise" style="--d:.08s;grid-column:span 2;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:24px;border:1px solid var(--line-dark);border-radius:16px;padding:32px;">
+          <img src="assets/7c5124dc04ee8c87c8e193bb723ce69a.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;z-index:0;">
+          <div style="position:absolute;inset:0;background:linear-gradient(90deg, rgba(9,12,20,.85) 0%, rgba(9,12,20,.55) 60%, rgba(9,12,20,.3) 100%);z-index:1;"></div>
+          <div style="position:relative;z-index:2;">
+            <span style="display:inline-block;background:rgba(21,44,99,.7);color:#fff;font-size:12px;padding:5px 12px;border-radius:999px;">Plataforma</span>
+            <h3 style="font-size:22px;color:#fff;margin-top:14px;">Solut_e Smart</h3>
+            <p class="smart-desc" style="font-size:14px;color:#fff;margin-top:8px;white-space:nowrap;">Monitoramento do consumo por hora, dia e mês, com dados que apoiam decisões contínuas.</p>
+            <span style="display:inline-block;margin-top:16px;font-size:13px;font-weight:700;color:var(--orange);">Saiba mais →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- O QUE VOCÊ GANHA -->
+  <section style="padding:88px 0;background:var(--navy);">
+    <div style="max-width:1180px;margin:0 auto;padding:0 32px;">
+      <h2 class="reveal" style="font-size:30px;font-weight:700;color:#fff;">Quando sua energia é bem gerida,<br>o resultado vai <span class="accent" style="font-weight:700;">além da economia</span></h2>
+      <div class="g4 reveal-group" style="display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px;">
+        <div style="background:var(--navy2);border:1px solid var(--line-dark);border-radius:12px;padding:22px;"><img src="assets/2716b551f92c8114f943e715fa6c6ce9.png" alt="" style="height:56px;width:auto;"><h3 style="font-size:15px;font-style:italic;color:#fff;margin-top:14px;">Mais previsibilidade</h3><p style="font-size:13px;color:#fff;margin-top:8px;">Custos mais claros e maior segurança para o planejamento.</p></div>
+        <div style="background:var(--navy2);border:1px solid var(--line-dark);border-radius:12px;padding:22px;"><img src="assets/00d089d2ca3309f1a0d44eb591777bf9.png" alt="" style="height:56px;width:auto;"><h3 style="font-size:15px;font-style:italic;color:#fff;margin-top:14px;">Mais controle</h3><p style="font-size:13px;color:#fff;margin-top:8px;">Visão integrada do consumo, dos contratos e dos resultados.</p></div>
+        <div style="background:var(--navy2);border:1px solid var(--line-dark);border-radius:12px;padding:22px;"><img src="assets/4e2ce0f7449d21316a6d56b90c0ea2de.png" alt="" style="height:56px;width:auto;"><h3 style="font-size:15px;font-style:italic;color:#fff;margin-top:14px;">Menos riscos</h3><p style="font-size:13px;color:#fff;margin-top:8px;">Acompanhamento contínuo das obrigações e mudanças do mercado.</p></div>
+        <div style="background:var(--navy2);border:1px solid var(--line-dark);border-radius:12px;padding:22px;"><img src="assets/df76d9da228c553c49711a0e6c048a43.png" alt="" style="height:56px;width:auto;"><h3 style="font-size:15px;font-style:italic;color:#fff;margin-top:14px;">Decisões estratégicas</h3><p style="font-size:13px;color:#fff;margin-top:8px;">Dados e análise para orientar cada contratação e negociação.</p></div>
+      </div>
+      <div class="reveal" style="text-align:center;margin-top:40px;">
+        <a href="contato.html" style="display:inline-flex;background:linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.28) 100%), var(--orange);color:#fff;font-weight:700;font-size:16px;padding:12px 22px;border-radius:8px;">Fale com um especialista</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer style="padding:56px 0 40px;background:var(--nearblack);">
+    <div style="max-width:1280px;margin:0 auto;padding:0 32px;">
+      <div class="g4" style="display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;">
+        <div>
+          <img src="assets/d7781537ea36465a768f2703843ffe12.png" alt="Solut_e Energia" style="height:30px;width:auto;">
+          <p style="margin-top:16px;font-size:14px;color:var(--muted-onDark);max-width:34ch;">Gestão de energia para empresas em todo o Brasil, do diagnóstico à decisão contínua.</p>
+        </div>
+        <div>
+          <div style="font-size:13px;color:var(--muted-onDark);margin-bottom:12px;">Empresa</div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <a href="sobre.html" style="color:var(--text-onDark);font-size:14px;">Quem somos</a>
+            <a href="contato.html" style="color:var(--text-onDark);font-size:14px;">Contato</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-size:13px;color:var(--muted-onDark);margin-bottom:12px;">Soluções</div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <a href="mercado-livre.html" style="color:var(--text-onDark);font-size:14px;">Mercado Livre</a>
+            <a href="contato.html" style="color:var(--text-onDark);font-size:14px;">Análise de faturamento</a>
+            <a href="contato.html" style="color:var(--text-onDark);font-size:14px;">Geração de energia</a>
+            <a href="smart.html" style="color:var(--text-onDark);font-size:14px;">Solut_e Smart</a>
+<a href="radar.html" style="color:var(--text-onDark);font-size:14px;">Radar</a>
+          </div>
+        </div>
+        <div>
+          <div style="font-size:13px;color:var(--muted-onDark);margin-bottom:12px;">Onde estamos</div>
+          <p style="font-size:14px;color:var(--muted-onDark);">Sede em São Paulo</p>
+          <div style="font-size:13px;color:var(--muted-onDark);margin-top:16px;margin-bottom:8px;">Escritórios</div>
+          <p style="font-size:14px;color:var(--muted-onDark);">Salvador, Bahia<br>Recife, Pernambuco</p>
+          <div style="display:flex;gap:12px;margin-top:16px;">
+            <a href="https://www.instagram.com/solut_eenergia/" aria-label="Instagram" style="display:flex;align-items:center;justify-content:center;width:34px;height:34px;border:1px solid var(--line-dark);border-radius:8px;color:var(--text-onDark);">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/solut-eenergia/" aria-label="LinkedIn" style="display:flex;align-items:center;justify-content:center;width:34px;height:34px;border:1px solid var(--line-dark);border-radius:8px;color:var(--text-onDark);">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5zM3 9.5h4V21H3zM9 9.5h3.8v1.56h.05c.53-.98 1.83-2.02 3.77-2.02 4.03 0 4.77 2.58 4.77 5.94V21h-4v-5.6c0-1.34-.02-3.06-1.86-3.06-1.87 0-2.16 1.46-2.16 2.97V21H9z"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <p style="margin-top:48px;font-size:13px;color:var(--muted-onDark);">© 2026 Solut_e Energia. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</div>
+<script data-dc-script data-props='{}'>
+class DCLogic {
+  constructor() {
+    const self = this;
+    requestAnimationFrame(() => { if (self.componentDidMount) self.componentDidMount(); });
+  }
+}
+
+class Component extends DCLogic {
+  componentDidMount() {
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const revealEls = document.querySelectorAll('.reveal, .reveal-group, .drop-group');
+    if (reduced) { revealEls.forEach((el) => el.classList.add('in-view')); return; }
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          revealObs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach((el) => revealObs.observe(el));
+  }
+  renderVals() { return {}; }
+}
+
+new Component();
+</script>
+<script src="menu.js" defer></script>
+</body>
+</html>
+
