@@ -109,7 +109,9 @@
             </div>
           </div>
         </div>
-        <button type="button" style="width:100%;margin-top:18px;background:var(--orange);color:#fff;font-weight:600;font-size:15px;padding:14px 26px;border-radius:8px;border:none;">Quero minha análise grátis</button>
+        <div aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;"><label>Não preencha este campo<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+        <p id="lpErr" role="alert" style="color:#c0391b;font-size:13px;margin-top:12px;min-height:16px;"></p>
+        <button type="submit" id="lpBtn" style="width:100%;margin-top:6px;background:var(--orange);color:#fff;font-weight:600;font-size:15px;padding:14px 26px;border-radius:8px;border:none;">Quero minha análise grátis</button>
         <p style="font-size:11px;color:var(--muted-ink);margin-top:10px;text-align:center;">Seus dados estão protegidos. <a href="#" style="color:var(--muted-ink);text-decoration:underline;">Política de privacidade</a></p>
       </form>
     </div>
@@ -223,6 +225,40 @@ class DCLogic {
 class Component extends DCLogic { renderVals() { return {}; } }
 
 new Component();
+</script>
+<script src="forms.js"></script>
+<script>
+(function () {
+  var form = document.getElementById('form');
+  if (!form) return;
+  var err = document.getElementById('lpErr');
+  var btn = document.getElementById('lpBtn');
+  var campos = ['f-nome', 'f-telefone', 'f-email', 'f-empresa'];
+  form.setAttribute('novalidate', '');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var vazio = campos.filter(function (id) { return !document.getElementById(id).value.trim(); });
+    if (vazio.length) { err.textContent = 'Preencha nome, telefone, e-mail e empresa.'; document.getElementById(vazio[0]).focus(); return; }
+    if (!/.+@.+\..+/.test(document.getElementById('f-email').value.trim())) { err.textContent = 'Informe um e-mail válido.'; document.getElementById('f-email').focus(); return; }
+    err.textContent = '';
+    var texto = btn.textContent;
+    btn.disabled = true; btn.textContent = 'Enviando...';
+    window.SoluteForms.enviar('analise-gratis', {
+      website: form.querySelector('[name="website"]').value,
+      nome: document.getElementById('f-nome').value,
+      telefone: document.getElementById('f-telefone').value,
+      email: document.getElementById('f-email').value,
+      empresa: document.getElementById('f-empresa').value,
+      estado: document.getElementById('f-estado').value,
+      gasto: document.getElementById('f-gasto').value
+    }).then(function () {
+      form.innerHTML = '<div style="text-align:center;padding:24px 8px;"><h2 style="font-size:21px;color:var(--navy);">Recebemos seu pedido!</h2><p style="font-size:14px;color:var(--muted-ink);margin-top:10px;">Um especialista da Solut_e vai falar com você em até 72h.</p></div>';
+    }).catch(function () {
+      err.textContent = 'Não foi possível enviar agora. Tente novamente ou ligue 0800 558 0092.';
+      btn.disabled = false; btn.textContent = texto;
+    });
+  });
+})();
 </script>
 </body>
 </html>
